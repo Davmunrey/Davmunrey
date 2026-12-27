@@ -1,42 +1,42 @@
-### Hi there 👋
+### Hi, I'm David Muñoz Rey 👋
 
-I'm **David Muñoz Rey**, a founder-engineer based in Spain 🇪🇸. I build products end to end, and I fix bugs in the open-source projects I rely on.
+**Founder-engineer in Spain 🇪🇸.** I build products end to end, and I fix the open-source tools I rely on: **60+ pull requests merged** into Prowler, REA, Univer, Plane and gstack.
 
-#### What I do
+[LinkedIn](https://www.linkedin.com/in/davmunrey) · [Trazum on npm](https://www.npmjs.com/package/@trazum/cli) · [Merged upstream](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3ADavmunrey%20-user%3ADavmunrey%20-user%3AMunozRey%20-user%3ATrazumAPP%20-user%3AHatidog)
 
-- 🛠️ **Shipping [Trazum](https://github.com/TrazumAPP/Trazum)**: an open-source CLI and MCP server, released on npm, that prices AI agent and API usage locally, per call
-- 📈 **Built [Propel](https://propeltech.io)**: an AI-native CRM for outbound sales
-- 🏋️ **Running [AEP Tarima](https://aep-tarima.vercel.app)**: the platform the Spanish Powerlifting Association's referees work in: championships, rosters, payouts, rules and exams ([source](https://github.com/Davmunrey/AEP-Referee-APP))
-- 🔓 **Contributing to open source**: [Prowler](https://github.com/prowler-cloud/prowler), [Univer](https://github.com/dream-num/univer), [REA](https://github.com/morluto/rea), [gstack](https://github.com/garrytan/gstack) and [Plane](https://github.com/makeplane/plane)
+#### What I'm building
+
+| | Product | What it does |
+| --- | --- | --- |
+| 🛠️ | **[Trazum](https://github.com/TrazumAPP/Trazum)** | Tells you what your AI agents cost, per project, without your prompts leaving the machine. CLI, MCP server and CI gate. Open source, on npm |
+| 🔎 | **[Anti-Slop](https://github.com/Davmunrey/anti-slop-index)** | Reviews pull requests with an open-weight model on a free GitHub runner, and publishes its scores, misses included. Open source |
+| 🏋️ | **[AEP Tarima](https://aep-tarima.vercel.app)** | The platform the Spanish Powerlifting Association's referees work in: championships, rosters, payouts, rules and exams. Live ([source](https://github.com/Davmunrey/AEP-Referee-APP)) |
+| 🛡️ | **[Grulla](https://github.com/Davmunrey/grulla)** | Audit readiness for Spanish SMEs, starting with ENS and NIS2. In development |
+| 📈 | **[Propel](https://propeltech.io)** | AI-native CRM for outbound sales |
+
+See what your own agents cost, with no global install and no API key:
+
+```bash
+npx @trazum/cli bill
+```
+
+#### Open source, merged upstream
+
+| Project | What I shipped | |
+| --- | --- | --- |
+| **[Prowler](https://github.com/prowler-cloud/prowler)**<br>Cloud security | Spain's National Security Framework (ENS, RD 311/2022) for Microsoft 365, in the CLI, API and PDF report ([#13394](https://github.com/prowler-cloud/prowler/pull/13394)), then extended to SharePoint, Exchange and Teams. Corrected the ENS catalogs for AWS, Azure and GCP | [Merged](https://github.com/prowler-cloud/prowler/pulls?q=is%3Apr+is%3Amerged+author%3ADavmunrey)<br>[In review](https://github.com/prowler-cloud/prowler/pulls?q=is%3Apr+is%3Aopen+author%3ADavmunrey) |
+| **[REA](https://github.com/morluto/rea)**<br>Reverse engineering | 64-bit PowerPC executables through Ghidra ([#12517](https://github.com/morluto/rea/pull/12517)), NES 2.0 ROMs ([#10674](https://github.com/morluto/rea/pull/10674)), Expo Router routes ([#10624](https://github.com/morluto/rea/pull/10624)), dual-signed Windows binaries ([#12082](https://github.com/morluto/rea/pull/12082)), and the Spanish website | [Merged](https://github.com/morluto/rea/pulls?q=is%3Apr+is%3Amerged+author%3ADavmunrey)<br>[In review](https://github.com/morluto/rea/pulls?q=is%3Apr+is%3Aopen+author%3ADavmunrey) |
+| **[Univer](https://github.com/dream-num/univer)**<br>Office SDK | Excel parity: new AMORDEGRC and EUROCONVERT functions, wildcards in SEARCH and XLOOKUP, locale-aware sorting, and edge cases in validation and conditional formatting | [Merged](https://github.com/dream-num/univer/pulls?q=is%3Apr+is%3Amerged+author%3ADavmunrey) |
+| **[Plane](https://github.com/makeplane/plane)**<br>Project management | Translation quality: settings headings in 16 more languages ([#10355](https://github.com/makeplane/plane/pull/10355)), plus plural, spelling and brand-name fixes across locales | [Merged](https://github.com/makeplane/plane/pulls?q=is%3Apr+is%3Amerged+author%3ADavmunrey) |
+| **[gstack](https://github.com/garrytan/gstack)**<br>Claude Code toolkit | Repaired sixteen documentation links ([#4394](https://github.com/garrytan/gstack/pull/4394)); co-author of the maintainer batches [#4677](https://github.com/garrytan/gstack/pull/4677) and [#4672](https://github.com/garrytan/gstack/pull/4672) | [Merged](https://github.com/garrytan/gstack/pulls?q=is%3Apr+is%3Amerged+author%3ADavmunrey) |
 
 #### Current focus
 
-- ENS (RD 311/2022) in Prowler: Microsoft 365 with SharePoint, Exchange and Teams is merged; AWS, Azure and GCP are in review, aligned with their CCN-STIC guides
-- Knowing what AI agents cost before the invoice arrives
-- Excel parity in Univer: formulas, sorting, filters, validation
-- Reverse engineering in REA, and its Spanish website
-- Translation quality in Plane: brand marks, plural forms and spelling across its locales
+- **Compliance as code:** ENS for AWS, Azure and GCP in Prowler, aligned with the CCN-STIC guides (in review)
+- **Agent economics:** knowing what AI agents cost before the invoice arrives
+- **Binary and firmware analysis:** Android emulators, CMSIS-SVD registers and trap instructions in REA (in review)
 
-#### Open-source contributions
-
-What I've shipped upstream, project by project.
-
-**[Prowler](https://github.com/prowler-cloud/prowler)** · [merged](https://github.com/prowler-cloud/prowler/pulls?q=is%3Apr+is%3Amerged+author%3ADavmunrey) · [in review](https://github.com/prowler-cloud/prowler/pulls?q=is%3Apr+is%3Aopen+author%3ADavmunrey)<br>
-Brought Spain's National Security Framework (ENS, RD 311/2022) to Microsoft 365: a new compliance framework with CLI, API and PDF report support that follows the CCN-STIC-885A guide and adds the SharePoint Online, Exchange Online and Teams requirements of 885B, 885C and 885D. Corrected requirement ids, groups and execution modes in the ENS catalogs for AWS, Azure and GCP, fixed how compliance CSVs, the ENS PDF report and the local dashboard present results, and made the AWS SNS, Service Catalog and IAM services read every page of their listings. In review: ENS for AWS, Azure and GCP aligned with their CCN-STIC guides, more ENS requirements covered by existing Microsoft 365 checks, Teams, Entra ID and Exchange Online checks that judge every tenant and mailbox correctly, and AWS IAM, Oracle Cloud and Huawei Cloud services that read every page.
-
-**[Univer](https://github.com/dream-num/univer)** · [merged](https://github.com/dream-num/univer/pulls?q=is%3Apr+is%3Amerged+author%3ADavmunrey)<br>
-Brought Univer's formulas and rules closer to Excel. AMORDEGRC, EUROCONVERT and ISO.CEILING now evaluate instead of returning `#NAME?`, with AMORDEGRC checked against 23,042 results computed in Excel; SEARCH, SEARCHB, XLOOKUP and XMATCH read `?` and `*` the way Excel does; and TRIM, EDATE, EOMONTH, UNICODE and UNICHAR return Excel's results. Conditional formatting and data validation compare text case-insensitively, Greek final sigma included, and handle Excel's edge cases in number validation and bottom N rules. Sorting a range now compares text by locale, and a tilde escapes `*`, `?` and `~` in wildcard patterns.
-
-**[REA](https://github.com/morluto/rea)** · [merged](https://github.com/morluto/rea/pulls?q=is%3Apr+is%3Amerged+author%3ADavmunrey) · [in review](https://github.com/morluto/rea/pulls?q=is%3Apr+is%3Aopen+author%3ADavmunrey)<br>
-Widened what REA can analyze: 64-bit PowerPC executables through Ghidra, NES 2.0 ROM containers, Expo Router routes and dual-signed Windows binaries. Fixed findings across Ghidra, Kuna, Android, Apple bundles, ARM entry points, JavaScript analysis and process handling, so results say what could not be recovered instead of overstating it, fixed the macOS setup for Hopper, and made several tests reliable, including on Node 22. Completed and reviewed the Spanish edition of the rea.tools website. In review: .NET parameter defaults, Apple bundle placement, a Hindi README, and a test fix for runs as root.
-
-**[gstack](https://github.com/garrytan/gstack)** · [merged](https://github.com/garrytan/gstack/pulls?q=is%3Apr+is%3Amerged+author%3ADavmunrey) · co-authored [#4677](https://github.com/garrytan/gstack/pull/4677) and [#4672](https://github.com/garrytan/gstack/pull/4672)<br>
-Fixed sixteen documentation links that pointed to missing sections. The maintainer batches that landed my other fixes credit me as co-author: the docs link check reads code fences as CommonMark does, the bootstrap tests pass when run as root, and `gstack-issue-links` labels each issue mention with the commit it comes from.
-
-**[Plane](https://github.com/makeplane/plane)** · [merged](https://github.com/makeplane/plane/pulls?q=is%3Apr+is%3Amerged+author%3ADavmunrey) · [in review](https://github.com/makeplane/plane/pulls?q=is%3Apr+is%3Aopen+author%3ADavmunrey)<br>
-Improved Plane's translations: the settings sidebar headings now read in 16 more languages, the Sticky brand mark stays untranslated in Spanish, French, Italian and Portuguese, and GitLab and plane.so are spelled correctly in every locale. I also reported that the Spanish interface mixed *tú* and *usted*; the maintainers' fix, which includes my commit for the last 19 strings, is in review. Also in review: the Plane AI brand mark kept in nine locales, German without a plural form it does not have, JavaScript spelled correctly in eleven locales, real apostrophes in French, Italian, Turkish and Ukrainian, and *Anda* capitalised in Indonesian.
-
-[All merged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3ADavmunrey%20-user%3ADavmunrey%20-user%3AMunozRey%20-user%3ATrazumAPP) · [In review](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Aopen%20author%3ADavmunrey%20-user%3ADavmunrey%20-user%3AMunozRey%20-user%3ATrazumAPP) · [Issues reported](https://github.com/search?type=issues&q=is%3Aissue%20author%3ADavmunrey%20-user%3ADavmunrey%20-user%3AMunozRey%20-user%3ATrazumAPP)
+[All merged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3ADavmunrey%20-user%3ADavmunrey%20-user%3AMunozRey%20-user%3ATrazumAPP%20-user%3AHatidog) · [In review](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Aopen%20author%3ADavmunrey%20-user%3ADavmunrey%20-user%3AMunozRey%20-user%3ATrazumAPP%20-user%3AHatidog) · [Issues reported](https://github.com/search?type=issues&q=is%3Aissue%20author%3ADavmunrey%20-user%3ADavmunrey%20-user%3AMunozRey%20-user%3ATrazumAPP%20-user%3AHatidog)
 
 <details>
 <summary>Also built</summary>
@@ -45,7 +45,3 @@ Improved Plane's translations: the settings sidebar headings now read in 16 more
 - [CreditCheck Dashboard](https://github.com/Davmunrey/CreditCheck-Dashboard): lead scoring and insights for CreditCheck
 
 </details>
-
-#### Let's connect
-
-[LinkedIn](https://www.linkedin.com/in/davmunrey) · [Trazum on npm](https://www.npmjs.com/package/@trazum/cli)
